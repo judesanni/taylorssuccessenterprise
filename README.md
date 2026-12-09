@@ -26,7 +26,7 @@ Static site: plain HTML, CSS and JavaScript. No build step, no framework, no mon
 | Page | File | Purpose |
 |---|---|---|
 | Home | `index.html` | Hero with the faded Resource Center photo and logo carousel, Resource Center funding feature, Meet Taylor, services, press pass, photo collage, FAQ |
-| Resource Center | `resource-center.html` | The funding case: opportunity, five service areas, the $150,000 ask, growth targets, three ways to get involved, founder, FAQ |
+| Resource Center | `resource-center.html` | The funding case: opportunity, five service areas, the $250,000 ask, growth targets, three ways to get involved, founder, FAQ |
 | About | `about.html` | Story, Business. People. Impact., what Taylor is building next, at-a-glance facts, FAQ |
 | Services | `services.html` | Six services with anchors, FAQ |
 | Work / Gallery | `work.html`, `gallery.html` | Category tiles that open galleries; the full filterable gallery (28 Vimeo videos and 27 photos) |
